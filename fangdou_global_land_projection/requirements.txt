@@ -1,0 +1,9 @@
+geopandas
+pandas
+numpy
+shapely
+matplotlib
+xarray
+netCDF4
+rasterio
+scipy
